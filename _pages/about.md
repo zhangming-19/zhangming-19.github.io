@@ -25,6 +25,7 @@ Academic Service
 Review for Elsevier Journals
 ======
 * Referees for [Pattern Recognition](https://www.sciencedirect.com/journal/pattern-recognition).
+* Referees for [Information Sciences](https://www.journals.elsevier.com/information-sciences).
 * Referees for [Expert Systems with Applications](https://www.sciencedirect.com/journal/expert-systems-with-applications).
 * Referees for [Information Processing & Management](https://www.sciencedirect.com/journal/information-processing-and-management).
 * Referees for [Engineering Applications of Artificial Intelligence](https://www.sciencedirect.com/journal/engineering-applications-of-artificial-intelligence).
@@ -52,14 +53,16 @@ Review for Springer Nature Journals
 
 Review for IEEE Journals and Conferences
 ======
-* Referees for [IEEE Signal Processing Letters](https://mc.manuscriptcentral.com/spl-ieee).
 * Referees for [IEEE Transactions on Circuits and Systems II: Express Briefs](https://ieee-cas.org/publication/TCAS-II).
 * Referees for [IEEE Journal of Biomedical and Health Informatics](https://mc.manuscriptcentral.com/jbhi-embs).
+* Referees for [IEEE Signal Processing Letters](https://mc.manuscriptcentral.com/spl-ieee).
 * Referees for [IEEE Access](https://ieeeaccess.ieee.org/).
-* Referees for [IEEE International Conference on Systems, Man, and Cybernetics (SMC 2026)](https://www.ieeesmc2026.org/).
+* Referees for [IEEE International Conference on Systems, Man, and Cybernetics (IEEE SMC 2026)](https://www.ieeesmc2026.org/).
+* Referees for [IEEE International Conference on Acoustics, Speech, and Signal Processing (IEEE ICASSP 2027)](https://cmsworkshops.com/ICASSP2027/).
 * Referees for [International Joint Conference on Neural Networks (IJCNN 2026)](https://www.inns.org/ijcnn-home).
 * Referees for [CCF International Conference on Natural Language Processing and Chinese Computing (NLPCC 2026)](https://tcci.ccf.org.cn/conference/2026/).
 * Referees for [International Conference on Circuits and Systems (ICCS 2026)](https://www.iccs.org/).
+
 
 Review for MDPI Journals
 ======
