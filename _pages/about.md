@@ -20,6 +20,7 @@ Academic Service
 * **Editorial Board Member** of [Intelligent Automation & Soft Computing](https://www.techscience.com/journal/iasc).
 * **Guest Editor** for the Themed Collection *[AI-Enabled Signal Processing and Intelligent Systems](https://ijs.tspsubmission.com/page/index.html#/submission?id=1&sectionid=2985)* in [Computers, Materials & Continua](https://www.techscience.com/journal/cmc). We warmly welcome your submissions!
 * **Guest Editor** for the Special Issue *[Artificial Intelligence for Next-Generation Electronic Devices, Circuits and Systems](https://www.mdpi.com/journal/jlpea/special_issues/6B7D8C2R0K)* in [Journal of Low Power Electronics and Applications](https://www.mdpi.com/journal/jlpea). We warmly welcome your submissions!
+* **Guest Editor** for the Special Issue *[Time Series Forecasting Techniques and Applications](https://journals.sagepub.com/topic/collections-act/003016/act?cf-mal-redirected=true&_gl=1*1iefq8x*_up*MQ..*_ga*OTk2NTYzNzI2LjE3OTYyMDU2Mzk.*_ga_60R758KFDG*czE3OTYyMDU2MzgkbzEkZzEkdDE3OTYyMDU2NDAkajU4JGwxJGgyMTA3NTYzNzgw)* in [Journal of Algorithms & Computational Technology](https://journals.sagepub.com/home/ACT). We warmly welcome your submissions!
 * **Publicity Chair** of [2026 6th International Conference on Circuits, Systems and Devices](https://iccsd.net/committee.html).
 
 
